@@ -765,10 +765,14 @@
         </ul>
       </div>
 
+      <!-- GitHub Pages용 지도: Pickle 미니앱은 embed/googlemap/ 좌표 형식을 쓰지만 웹에서는 Google Maps embed URL이 필요 -->
       <iframe
         class="map-frame"
-        src="embed/googlemap/37.481866,126.994609,16"
-        title="애즈온헤어 위치 지도">
+        src="https://maps.google.com/maps?cid=8863903739490432562&amp;z=17&amp;hl=ko&amp;output=embed"
+        title="애즈온헤어 위치 지도"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen>
       </iframe>
 
       <div class="map-links">
